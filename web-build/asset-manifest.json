@@ -1,0 +1,24 @@
+{
+  "files": {
+    "app.js": "/static/js/app.886717a9.chunk.js",
+    "app.js.map": "/static/js/app.886717a9.chunk.js.map",
+    "runtime~app.js": "/static/js/runtime~app.27401809.js",
+    "runtime~app.js.map": "/static/js/runtime~app.27401809.js.map",
+    "static/js/2.f78d9e15.chunk.js": "/static/js/2.f78d9e15.chunk.js",
+    "static/js/2.f78d9e15.chunk.js.map": "/static/js/2.f78d9e15.chunk.js.map",
+    "fonts/MaterialCommunityIcons.ttf": "/./fonts/MaterialCommunityIcons.ttf",
+    "favicon-16.png": "/favicon-16.png",
+    "favicon-32.png": "/favicon-32.png",
+    "favicon.ico": "/favicon.ico",
+    "index.html": "/index.html",
+    "manifest.json": "/manifest.json",
+    "serve.json": "/serve.json",
+    "static/js/2.f78d9e15.chunk.js.LICENSE.txt": "/static/js/2.f78d9e15.chunk.js.LICENSE.txt",
+    "static/media/chuyenxe.jpeg": "/static/media/chuyenxe.1d342361.jpeg"
+  },
+  "entrypoints": [
+    "static/js/runtime~app.27401809.js",
+    "static/js/2.f78d9e15.chunk.js",
+    "static/js/app.886717a9.chunk.js"
+  ]
+}
